@@ -1,9 +1,8 @@
 # Szymon Jędryczko
 
-I build AI applications for employees and customers. My work includes hybrid
-document search in Qdrant and local model serving with llama.cpp. At Emitel,
-I built an assistant that drafts tickets for users to review and confirm
-before submission.
+I build AI applications for employees and customers: document search that
+combines meaning with keyword matching, assistants whose drafts a person
+approves, and language models hosted on local hardware.
 
 [Portfolio in English](https://szymonjedryczko.vercel.app/en) · <a href="https://szymonjedryczko.vercel.app/" lang="pl">Portfolio po polsku</a> · [LinkedIn](https://www.linkedin.com/in/szymon-jedryczko)
 
@@ -17,15 +16,20 @@ before submission.
 
 ## Outside work
 
-**[Voxmill](https://tenzanlogic.com/en/voxmill/)** transcribes audio offline on Apple
-computers. In my September 2026 test, it reached 7.7% word error rate on the
-758 Polish read-speech clips in the FLEURS test split, using Whisper
-large-v3-turbo Q5_0 and normalised text. I have not measured accuracy on
-meetings or interviews. [Method and results](https://tenzanlogic.com/en/voxmill/help/#pliki).
+**[Voxmill](https://tenzanlogic.com/en/voxmill/)** is an app that turns speech
+into text offline on Apple computers. I wrote the app in Rust and TypeScript
+using Tauri 2 and whisper.cpp. In September 2026 I measured Pro on FLEURS read
+speech: a word error rate (WER) of 7.7% for 758 Polish recordings and 6.7% for
+647 English recordings. WER counts errors per 100 reference words. I did not
+measure meetings or interviews.
+[Method and results](https://tenzanlogic.com/en/voxmill/help/#pliki).
 
-**[HSPMN](https://github.com/NetBr3ak/hspmn)** is an experiment in routing tokens
-between Gated DeltaNet and Native Sparse Attention. I withdrew the original
-speedup claim. A later audit found an error in the training targets. Version
-5.1.0 fixes the reference code, but I have not repeated training at the
-original scale.
+**[HSPMN](https://github.com/NetBr3ak/hspmn)** (hybrid language models, 2026).
+In an unreviewed draft paper, I described a model that routes tokens to Gated
+DeltaNet or Native Sparse Attention. When reviewing the results,
+I found incorrectly shifted training targets and access to future tokens.
+Version 5.1.0 fixes the reference code. I have not repeated training at the
+original scale. I retracted the claimed 3.32x speedup. An earlier report listed
+0.95x for HSPMN v3.0 against a compiled dense model. That comparison predates
+the fixes.
 [Reproduction status](https://github.com/NetBr3ak/hspmn#reproduction-status).
