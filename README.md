@@ -9,7 +9,7 @@ AI engineer in Kraków with almost 4 years in IT (since January 2023). Since Apr
 - **Computer vision:** I built an RF-DETR system for camera streams that detects, tracks and classifies objects and reads licence plates. A separate RF-DETR Large detector, fine-tuned on 1,439 images, reaches 77.2% mAP@50 on 147 held-out test images.
 - **MCP servers in Rust:** I built read-only MCP servers, the services that give AI assistants access to company data, and ported most of them from Python to Rust. Each of the 97 reference replies matches the Python version byte for byte. Tuning and a result cache raised one Rust server from 198 to 427 requests per second, and to 283 without the cache (load test: 2 cores, 64 concurrent connections, 1,751 cases).
 - **Local inference:** speculative decoding in llama.cpp sped up an open language model on one graphics card from 63–75 to 97–122 tokens per second (measured before and after the change).
-- **LLM apps in production:** an IT service desk assistant drafts tickets from Polish descriptions with LLM function calling. Checks in code validate the model's output, and a ticket goes ahead only after the user confirms it. A mobile app that drafts expenses from voice or text and a risk analysis app also run in production.
+- **LLM apps in production:** an IT service desk assistant drafts tickets from Polish descriptions with LLM function calling. Checks in code validate the model's output, and a ticket goes ahead only after the user confirms it. Expense and risk analysis apps I built also run in production.
 
 ## What I work with
 
