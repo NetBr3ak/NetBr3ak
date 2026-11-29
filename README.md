@@ -1,8 +1,9 @@
 # Szymon Jędryczko
 
-I build AI applications for employees and customers: document search that
-combines meaning with keyword matching, assistants whose drafts a person
-approves, and language models hosted on local hardware.
+I build AI applications and measure whether they work: document search that
+quotes its source and says so when the evidence is too weak, assistants whose
+drafts a person approves, and language models that run on local hardware or
+in the browser.
 
 [Portfolio in English](https://szymonjedryczko.vercel.app/en) · <a href="https://szymonjedryczko.vercel.app/" lang="pl">Portfolio po polsku</a> · [LinkedIn](https://www.linkedin.com/in/szymon-jedryczko)
 
@@ -11,6 +12,8 @@ approves, and language models hosted on local hardware.
 | Project | What you can inspect |
 |---|---|
 | [Astro #18660](https://github.com/withastro/astro/pull/18660) | I reproduced and fixed a variable font preload bug, then added a regression test. The change was merged. |
+| [sherpa-onnx #4171](https://github.com/k2-fsa/sherpa-onnx/pull/4171) | I added progress reporting to the Rust API for speaker diarization (who spoke when), with a test. The change was merged. |
+| [OpenClaw 2026.10.5](https://docs.openclaw.ai/releases/2026.10.5) | In the issue on Amazon Bedrock prompt-cache misses, I explained which request changes invalidate the cache and backed sorting the tools by name. The release notes thank me and two other people. |
 | [hdfour](https://github.com/NetBr3ak/hdfour) | A read-only HDF4 and HDF-EOS2 reader in Rust, with Python and WebAssembly bindings. Tests compare its output with the reference HDF4 C library. |
 | [BETON](https://github.com/NetBr3ak/beton) | Runs installed linters, type checkers and relevant tests after edits in Claude Code. It can follow local Python imports to find affected tests. |
 
