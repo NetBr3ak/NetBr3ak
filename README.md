@@ -1,6 +1,6 @@
 # Szymon Jędryczko
 
-I build and run LLM applications in production: RAG, MCP servers and local LLM inference, in Python and Rust, plus computer vision on RF-DETR. Every number I publish comes with the method behind it.
+I build and run LLM applications in production: RAG, MCP servers and local LLM inference, in Python and Rust. I also build computer vision systems on RF-DETR. I publish my numbers with the method used to measure them.
 
 [Portfolio in English](https://szymonjedryczko.vercel.app/en) · <a href="https://szymonjedryczko.vercel.app/" lang="pl">Portfolio po polsku</a> · [LinkedIn](https://www.linkedin.com/in/szymon-jedryczko)
 
@@ -10,7 +10,7 @@ I build and run LLM applications in production: RAG, MCP servers and local LLM i
 
 **Computer vision and ML:** PyTorch, RF-DETR, RT-DETR, YOLO, ONNX, TensorRT, TensorRT-LLM, FP16 and INT8 quantization, whisper.cpp, sherpa-onnx
 
-**Code and data:** Python (FastAPI, pytest, uv), Rust (tokio, hyper, wgpu), TypeScript (React, Next.js), SQL, PostgreSQL, DuckDB, pandas, Docker, Linux, CI/CD
+**Code and data:** Python (FastAPI, pytest, uv), Rust (tokio, hyper, Tauri), TypeScript (React, Next.js), SQL, PostgreSQL, DuckDB, pandas, Docker, Linux, CI/CD
 
 **Security:** prompt-injection defence, OpenID Connect, container hardening, penetration testing (Burp Suite, Metasploit, Nmap)
 
