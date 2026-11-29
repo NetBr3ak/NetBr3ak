@@ -28,7 +28,7 @@ I build and run LLM applications in production: RAG, MCP servers and local LLM i
 
 **[Voxmill](https://tenzanlogic.com/en/voxmill/)** is an app that turns speech
 into text offline on Apple computers. I wrote the app in Rust and TypeScript
-using Tauri 2 and whisper.cpp. In September 2026 I measured Pro on FLEURS read
+using Tauri 2 and whisper.cpp. In September 2026 I measured the Pro model on FLEURS read
 speech: a word error rate (WER) of 7.7% for 758 Polish recordings and 6.7% for
 647 English recordings. WER counts errors per 100 reference words. I did not
 measure meetings or interviews.
