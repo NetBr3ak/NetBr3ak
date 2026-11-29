@@ -1,6 +1,6 @@
 # Szymon Jędryczko
 
-AI engineer in Kraków with almost 4 years in IT (since January 2023). Since April 2025 I take AI projects at Emitel S.A. from idea to production: LLM applications, RAG, MCP servers, local inference and computer vision, in Python and Rust. In my vision system, RF-DETR Seg-Large segments a 2560 × 1440 frame in 80–120 ms on one graphics card, and I publish every number with the method used to measure it.
+AI engineer in Kraków with almost 4 years in IT (since January 2023). Since April 2025 I have taken AI projects at Emitel S.A. from idea to production: LLM applications, RAG, MCP servers, local inference and computer vision, in Python and Rust. In my vision system, RF-DETR Seg-Large segments a 2560 × 1440 frame in 80–120 ms on one graphics card, and I publish every number with the method used to measure it.
 
 [Portfolio in English](https://szymonjedryczko.vercel.app/en) · <a href="https://szymonjedryczko.vercel.app/" lang="pl">Portfolio po polsku</a> · [LinkedIn](https://www.linkedin.com/in/szymon-jedryczko)
 
@@ -48,7 +48,7 @@ measure meetings or interviews.
 | TinyServe | A small language model runs in the browser on the graphics card (WebGPU), with no server. Seven views show what the model does at each token. | [Live demo](https://tinyserve.tenzanlogic.com/tinyserve/) |
 | Paste Shield | Before you paste a text into a chatbot, it replaces names, email addresses, numbers, API keys and passwords with labels, then puts the real values back into the reply. The AI model runs in the browser. | [Live demo](https://tenzanlogic.com/paste-shield/) |
 | AstrOS | A Rust engine computes satellite orbits on the graphics card and draws up to 50,000 objects at once in the browser. | [Live demo](https://tenzanlogic.com/astros/) |
-| hdfour | A read-only HDF4 and HDF-EOS2 reader in Rust, with Python and WebAssembly bindings. Tests compare its output with the reference HDF4 C library. | [Repository](https://github.com/NetBr3ak/hdfour) |
+| hdfour | A read-only HDF4 and HDF-EOS2 reader in Rust, with Python and WebAssembly bindings. Golden tests compare every value with the HDF4 C library, byte for byte. Release v0.1.0, work in progress. | [Repository](https://github.com/NetBr3ak/hdfour) |
 | BETON | Runs installed linters, type checkers and relevant tests after edits in Claude Code. It follows local Python imports to find affected tests and rejects shortcuts such as noqa comments and skipped tests. | [Repository](https://github.com/NetBr3ak/beton) |
 | Release Field Skills | Three agent skills for release time: does the shipped build install, does a published number describe the shipped program, does an older client or file still work. | [Repository](https://github.com/NetBr3ak/release-field-skills) |
 | Millwright | A shop-floor simulator in the browser: eight machines take orders, break down and recover, and a scheduler assigns each next order. | [Live demo](https://tenzanlogic.com/millwright/) |
