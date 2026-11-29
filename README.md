@@ -1,11 +1,18 @@
 # Szymon Jędryczko
 
-I build AI applications and measure whether they work: document search that
-quotes its source and says so when the evidence is too weak, assistants whose
-drafts a person approves, and language models that run on local hardware or
-in the browser.
+I build and run LLM applications in production: RAG, MCP servers and local LLM inference, in Python and Rust, plus computer vision on RF-DETR. Every number I publish comes with the method behind it.
 
 [Portfolio in English](https://szymonjedryczko.vercel.app/en) · <a href="https://szymonjedryczko.vercel.app/" lang="pl">Portfolio po polsku</a> · [LinkedIn](https://www.linkedin.com/in/szymon-jedryczko)
+
+## What I work with
+
+**LLM and RAG:** llama.cpp, vLLM, Qwen, Gemini API, Open WebUI, Qdrant, BM25, RRF, rerankers, MCP, pydantic
+
+**Computer vision and ML:** PyTorch, RF-DETR, RT-DETR, YOLO, ONNX, TensorRT, TensorRT-LLM, FP16 and INT8 quantization, whisper.cpp, sherpa-onnx
+
+**Code and data:** Python (FastAPI, pytest, uv), Rust (tokio, hyper, wgpu), TypeScript (React, Next.js), SQL, PostgreSQL, DuckDB, pandas, Docker, Linux, CI/CD
+
+**Security:** prompt-injection defence, OpenID Connect, container hardening, penetration testing (Burp Suite, Metasploit, Nmap)
 
 ## Selected open-source work
 
