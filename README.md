@@ -13,7 +13,7 @@ in the browser.
 |---|---|
 | [Astro #18660](https://github.com/withastro/astro/pull/18660) | I reproduced and fixed a variable font preload bug, then added a regression test. The change was merged. |
 | [sherpa-onnx #4171](https://github.com/k2-fsa/sherpa-onnx/pull/4171) | I added progress reporting to the Rust API for speaker diarization (who spoke when), with a test. The change was merged. |
-| [OpenClaw 2026.10.5](https://docs.openclaw.ai/releases/2026.10.5) | In the issue on Amazon Bedrock prompt-cache misses, I explained which request changes invalidate the cache and backed sorting the tools by name. The release notes thank me and two other people. |
+| [OpenClaw #127562](https://github.com/openclaw/openclaw/issues/127562#issuecomment-5382681337) | In the issue on Amazon Bedrock prompt-cache misses, I explained which request changes invalidate the cache and backed sorting the tools by name. Another contributor wrote the fix. The 2026.10.5 release notes thank the author, me and one other person. |
 | [hdfour](https://github.com/NetBr3ak/hdfour) | A read-only HDF4 and HDF-EOS2 reader in Rust, with Python and WebAssembly bindings. Tests compare its output with the reference HDF4 C library. |
 | [BETON](https://github.com/NetBr3ak/beton) | Runs installed linters, type checkers and relevant tests after edits in Claude Code. It can follow local Python imports to find affected tests. |
 
