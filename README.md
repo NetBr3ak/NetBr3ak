@@ -1,6 +1,6 @@
 # Szymon Jędryczko
 
-AI engineer in Kraków. Almost 4 years in IT, AI projects at Emitel S.A. since 2025. I build LLM and RAG applications and MCP servers, run models locally and work on computer vision, in Python and Rust.
+AI engineer. Almost 4 years in IT, AI projects at Emitel S.A. since 2025. I build LLM and RAG applications and MCP servers, run models locally and work on computer vision, in Python and Rust.
 
 [Portfolio in English](https://szymonjedryczko.vercel.app/en) · <a href="https://szymonjedryczko.vercel.app/" lang="pl">Portfolio po polsku</a> · [LinkedIn](https://www.linkedin.com/in/szymon-jedryczko)
 
@@ -25,17 +25,17 @@ AI engineer in Kraków. Almost 4 years in IT, AI projects at Emitel S.A. since 2
 
 | Project | Status | What I did |
 |---|---|---|
-| [Astro #18660](https://github.com/withastro/astro/pull/18660) | Merged | I fixed how Astro preloads a variable font for a range of weights and added a regression test. |
-| [sherpa-onnx #4171](https://github.com/k2-fsa/sherpa-onnx/pull/4171) | Merged | I added progress reporting to the Rust API for speaker diarization, with a test. |
+| [Astro #18660](https://github.com/withastro/astro/pull/18660) | Merged into Astro | Fixed how Astro preloads a variable font for a range of weights, with a regression test. |
+| [sherpa-onnx #4171](https://github.com/k2-fsa/sherpa-onnx/pull/4171) | Merged into sherpa-onnx | Added progress reporting to the Rust API for speaker diarization, with a test. |
 | [num2words #697](https://github.com/savoirfairelinux/num2words/pull/697) | Open, awaiting review | In a library that turns numbers into words, the fix corrects compound Polish ordinals for thousands and millions and adds regression tests. |
 | [pyhdf #89](https://github.com/fhs/pyhdf/pull/89) | Open, awaiting review | The fix lets pyhdf read and write little-endian numeric datasets in HDF4 files, and adds tests. |
-| [OpenClaw #127562](https://github.com/openclaw/openclaw/issues/127562#issuecomment-5382681337) | Issue comment | I explained which request changes invalidate the Amazon Bedrock prompt cache and backed sorting the tools by name. Another contributor wrote the fix. |
+| [OpenClaw #127562](https://github.com/openclaw/openclaw/issues/127562#issuecomment-5382681337) | Issue diagnosis | Identified which request changes invalidate the Amazon Bedrock prompt cache. The merged fix, by another author, sorts tools by name. |
 
 ## Projects
 
 **[Voxmill](https://tenzanlogic.com/en/voxmill/)** turns speech into text offline
-on Apple computers. I wrote it in Rust and TypeScript with Tauri 2 and
-whisper.cpp. On FLEURS read speech, its Pro model makes 7.7 errors per 100 words
+on Apple computers. Stack: Rust, TypeScript, Tauri 2, whisper.cpp.
+On FLEURS read speech, its Pro model makes 7.7 errors per 100 words
 in Polish and 6.7 in English.
 [Method and results](https://tenzanlogic.com/en/voxmill/help/#pliki).
 
