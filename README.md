@@ -7,7 +7,7 @@ AI engineer. Almost 4 years in IT, AI projects at Emitel S.A. since 2025. I buil
 ## Recent work
 
 - **Computer vision:** I detect and segment objects with RF-DETR, then track and classify them. RF-DETR Seg-Large segments a 2560 × 1440 frame in 80–120 ms on one graphics card.
-- **RAG:** the model answers from documents. I combine search by meaning with BM25 keyword search, and a reranker sets the order of results. In [my demo](https://tenzanlogic.com/desk/en/ask/), every quote links to its page in the PDF.
+- **RAG:** the model answers from documents. I combine search by meaning with BM25 keyword search, and a reranker sets the order of results.
 - **Local inference:** speculative decoding in llama.cpp sped up an open language model on one graphics card from 63–75 to 97–122 tokens per second.
 - **LLM applications and MCP:** I use function calling and structured output. The model proposes, code checks the output, and a person approves it.
 
@@ -42,7 +42,6 @@ in Polish and 6.7 in English.
 | Project | What it does | Link |
 |---|---|---|
 | KSeF Guard | A register of invoices issued outside KSeF, Poland's e-invoicing system. It counts the legal deadline for sending each invoice in business days and produces a PDF proof that the deadline was met. Invoice data stays in the browser. | [Live demo, in Polish](https://tenzanlogic.com/ksefguard/) |
-| Ask | Answers questions in Polish and English about a fictional company's documents, quotes a sentence with its PDF page and refuses when the evidence is too thin. | [Live demo](https://tenzanlogic.com/desk/en/ask/) |
 | TinyServe | A small language model runs in the browser on the graphics card with WebGPU, without a server. The app's views show what the model does at each token. | [Live demo](https://tinyserve.tenzanlogic.com/tinyserve/) |
 | Paste Shield | Before you paste a text into a chatbot, it replaces names, email addresses, numbers, API keys and passwords with labels, then puts the real values back into the reply. The AI model runs in the browser. | [Live demo](https://tenzanlogic.com/paste-shield/) |
 | AstrOS | A Rust engine computes satellite orbits on the graphics card with WebGPU and draws up to 50,000 objects at once in the browser. About 17,000 of them are real objects from the CelesTrak catalogue; the rest are generated. | [Live demo](https://tenzanlogic.com/astros/) |
