@@ -8,7 +8,7 @@ AI engineer. Almost 4 years in IT, AI projects at Emitel S.A. since 2025. I buil
 
 - **Computer vision:** I detect and segment objects with RF-DETR, then track and classify them. RF-DETR Seg-Large segments a 2560 × 1440 frame in 80–120 ms on one graphics card.
 - **RAG:** the model answers from documents. I combine search by meaning with BM25 keyword search, and a reranker sets the order of results.
-- **Local inference:** speculative decoding in llama.cpp sped up an open language model on one graphics card from 63–75 to 97–122 tokens per second.
+- **Local inference:** speculative decoding in llama.cpp sped up an open language model on one graphics card.
 - **LLM applications and MCP:** I use function calling and structured output. The model proposes, code checks the output, and a person approves it.
 
 ## What I work with
