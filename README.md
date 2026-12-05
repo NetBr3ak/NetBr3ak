@@ -1,6 +1,6 @@
 # Szymon Jędryczko
 
-AI engineer. Almost 4 years in IT, AI projects at Emitel S.A. since 2025. I build LLM and RAG applications and MCP servers, run models locally and work on computer vision, in Python and Rust.
+AI engineer. I build LLM and RAG applications and MCP servers, run models locally and work on computer vision, in Python and Rust.
 
 [Portfolio in English](https://szymonjedryczko.vercel.app/en) · <a href="https://szymonjedryczko.vercel.app/" lang="pl">Portfolio po polsku</a> · [LinkedIn](https://www.linkedin.com/in/szymon-jedryczko)
 
