@@ -41,8 +41,8 @@ in Polish and 6.7 in English.
 
 | Project | What it does | Link |
 |---|---|---|
-| KSeF Guard | A register of invoices issued outside KSeF, Poland's e-invoicing system. It counts the legal deadline for sending each invoice in business days and produces a PDF proof that the deadline was met. Invoice data stays in the browser. | [Live demo, in Polish](https://tenzanlogic.com/ksefguard/) |
-| TinyServe | A small language model runs in the browser on the graphics card with WebGPU, without a server. The app's views show what the model does at each token. | [Live demo](https://tinyserve.tenzanlogic.com/tinyserve/) |
+| KSeF Guard | A register of invoices issued outside KSeF, Poland's e-invoicing system. It counts the legal deadline for sending each invoice in business days and produces a PDF proof that the deadline was met. Invoice data stays in the browser. | Deprecated |
+| TinyServe | A small language model runs in the browser on the graphics card with WebGPU, without a server. The app's views show what the model does at each token. | Deprecated |
 | Paste Shield | Before you paste a text into a chatbot, it replaces names, email addresses, numbers, API keys and passwords with labels, then puts the real values back into the reply. The AI model runs in the browser. | [Live demo](https://tenzanlogic.com/paste-shield/) |
 | AstrOS | A Rust engine computes satellite orbits on the graphics card with WebGPU and draws up to 50,000 objects at once in the browser. About 17,000 of them are real objects from the CelesTrak catalogue; the rest are generated. | [Live demo](https://tenzanlogic.com/astros/) |
 | hdfour | A Rust reader for HDF4 and HDF-EOS2 files, the formats of some NASA satellite data, with Python and WebAssembly bindings. Tests compare every value with the HDF4 C library. Work in progress. | [Repository](https://github.com/NetBr3ak/hdfour) |
