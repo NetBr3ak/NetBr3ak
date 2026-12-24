@@ -29,9 +29,11 @@ I build AI applications that find answers in documents and recognise objects in 
 
 | Project | What it does |
 |---|---|
-| [Paste Shield](https://tenzanlogic.com/paste-shield/) | Detects names, email addresses and API keys and replaces them with labels before you paste text into a chatbot. Paste the reply back to restore them. It can miss some items, so check the text first. The detection model runs in the browser. |
+| [Paste Shield](https://tenzanlogic.com/paste-shield/) | Replaces names, email addresses and API keys with labels in your browser. Check the text before sharing it because detection can miss details. Paste the reply back to restore the values. |
 | [Millwright](https://tenzanlogic.com/millwright/) | Shows how a breakdown of one of eight machines changes a production schedule. |
-| [AstrOS](https://tenzanlogic.com/astros/) | Runs in the browser and calculates the positions of about 29,400 satellites and pieces of debris from the CelesTrak catalogue. Rust and WebGPU. |
+| [Helio](https://helio.tenzanlogic.com/helio/en/) | Estimates how much energy and revenue a solar farm lost while an inverter was offline. |
+| [AstrOS](https://tenzanlogic.com/astros/) | Uses Rust and WebGPU to plot satellite orbits and space debris in your browser from CelesTrak data. Find the ISS and check the age of the orbital data. |
+| [llm.wasm](https://netbr3ak.github.io/llm.wasm/) | Runs Qwen3.5-2B in your browser. The first chat requires a 1.21 GB model download. [Source code](https://github.com/NetBr3ak/llm.wasm) |
 | [Voxmill](https://tenzanlogic.com/en/voxmill/) | A cloud service that transcribes meetings and labels each speaker. In development. |
 | [hdfour](https://github.com/NetBr3ak/hdfour) | Reads HDF4 and HDF-EOS2 files, the formats of some NASA satellite data. Rust, with Python and WebAssembly bindings. Work in progress. |
 | [BETON](https://github.com/NetBr3ak/beton) | Runs linters, type checks and related tests after each Claude Code edit, and rejects shortcuts such as skipped tests. |
