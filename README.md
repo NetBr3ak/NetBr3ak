@@ -5,7 +5,7 @@
   </picture>
 </a>
 
-I build AI applications that find answers in documents and recognise objects in camera footage, and I measure how well they do it. I write Python and Rust.
+I am an AI Solutions Engineer. I build applications that find answers in documents and recognise objects in camera footage, and I measure how well they work. I write Python and Rust.
 
 [Portfolio in English](https://szymonjedryczko.vercel.app/en) · <a href="https://szymonjedryczko.vercel.app/" lang="pl">Portfolio po polsku</a> · [LinkedIn](https://www.linkedin.com/in/szymon-jedryczko)
 
@@ -30,11 +30,11 @@ I build AI applications that find answers in documents and recognise objects in 
 | Project | What it does |
 |---|---|
 | [Paste Shield](https://tenzanlogic.com/paste-shield/) | Replaces names, email addresses and API keys with labels in your browser. Check the text before sharing it because detection can miss details. Paste the reply back to restore the values. |
-| [Millwright](https://tenzanlogic.com/millwright/) | Shows how a breakdown of one of eight machines changes a production schedule. |
-| [Helio](https://helio.tenzanlogic.com/helio/en/) | Estimates how much energy and revenue a solar farm lost while an inverter was offline. |
+| [Millwright](https://tenzanlogic.com/millwright/) | A production scheduling simulator. Stop one of eight machines and see which stations take over its orders. |
+| [Helio](https://helio.tenzanlogic.com/helio/en/) | Estimates how much energy and revenue a solar installation lost while an inverter was offline. |
 | [AstrOS](https://tenzanlogic.com/astros/) | Uses Rust and WebGPU to plot satellite orbits and space debris in your browser from CelesTrak data. Find the ISS and check the age of the orbital data. |
 | [llm.wasm](https://netbr3ak.github.io/llm.wasm/) | Runs Qwen3.5-2B in your browser. The first chat requires a 1.21 GB model download. [Source code](https://github.com/NetBr3ak/llm.wasm) |
-| [Voxmill](https://tenzanlogic.com/en/voxmill/) | A cloud service that transcribes meetings and labels each speaker. In development. |
+| [Voxmill](https://tenzanlogic.com/en/voxmill/) | Turns meeting recordings into transcripts with speaker labels. The cloud version is in development. |
 | [hdfour](https://github.com/NetBr3ak/hdfour) | Reads HDF4 and HDF-EOS2 files, the formats of some NASA satellite data. Rust, with Python and WebAssembly bindings. Work in progress. |
 | [BETON](https://github.com/NetBr3ak/beton) | Runs linters, type checks and related tests after each Claude Code edit, and rejects shortcuts such as skipped tests. |
 | [Release Field Skills](https://github.com/NetBr3ak/release-field-skills) | Three agent skills that check a release before it ships. |
@@ -45,7 +45,7 @@ I build AI applications that find answers in documents and recognise objects in 
 
 ## Tools
 
-- **LLM and RAG:** llama.cpp, vLLM, Qwen, Gemini API, Qdrant, BM25, rerankers, embeddings, MCP, pydantic
+- **LLM and RAG:** llama.cpp, vLLM, Qwen, Gemini API, Qdrant, BM25, rerankers, embeddings, MCP, Pydantic
 - **Computer vision and ML:** PyTorch, RF-DETR, ONNX, TensorRT (FP16, INT8), OpenCV, whisper.cpp, sherpa-onnx
 - **Code:** Python (FastAPI, pytest, uv), Rust (tokio, hyper, Tauri), TypeScript (React, Next.js), WebAssembly, SQL, Docker, Linux
 - **Security:** prompt-injection defence, OpenID Connect, container hardening, penetration testing
