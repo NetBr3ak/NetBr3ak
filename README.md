@@ -1,7 +1,7 @@
 <a href="https://szymonjedryczko.vercel.app/en">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./banners/github-dark.svg">
-    <img src="./banners/github-light.svg" width="100%" alt="Szymon Jędryczko, AI Engineer">
+    <img src="./banners/github-light.svg" width="100%" alt="Szymon Jędryczko, AI Solutions Engineer">
   </picture>
 </a>
 
