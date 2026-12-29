@@ -25,9 +25,7 @@ I am an AI Solutions Engineer. I build applications that find answers in documen
 | [num2words #697](https://github.com/savoirfairelinux/num2words/pull/697), open, awaiting review | Corrects Polish ordinal numbers for whole thousands and millions. Without the change, the ordinal of 110,000 raises an error and the ordinal of 121,000 is misspelt. |
 | [pyhdf #89](https://github.com/fhs/pyhdf/pull/89), open, awaiting review | Lets pyhdf read and write little-endian numeric datasets in HDF4 files. |
 
-## Projects
-
-These are my own projects, not client work. The ones on tenzanlogic.com belong to my software studio, Tenzan Logic.
+## My projects
 
 | Project | What it does |
 |---|---|
