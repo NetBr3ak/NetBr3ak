@@ -29,10 +29,10 @@ I am an AI Solutions Engineer. I build applications that find answers in documen
 
 | Project | What it does |
 |---|---|
-| [Paste Shield](https://tenzanlogic.com/paste-shield/) | Replaces the names, email addresses, card numbers and API keys it finds with labels, in your browser. It can miss some, so check the text before you share it. Paste the reply back to restore the values. |
-| [Millwright](https://tenzanlogic.com/millwright/) | A production scheduling simulator with an invented factory of eight machines. Break one and watch the plan change. |
+| [Paste Shield](https://tenzanlogic.com/paste-shield/?lang=en) | Replaces the names, email addresses, card numbers and API keys it finds with labels, in your browser. It can miss some, so check the text before you share it. Paste the reply back to restore the values. |
+| [Millwright](https://tenzanlogic.com/millwright/?lang=en) | A production scheduling simulator with an invented factory of eight machines. Break one and watch the plan change. |
 | [Helio](https://helio.tenzanlogic.com/helio/en/) | Finds inverters that stopped and estimates the lost energy and revenue. Example: one rooftop installation in the USA, public data, 2015. |
-| [AstrOS](https://tenzanlogic.com/astros/) | Shows satellites and space debris on their orbits in your browser, calculated from the CelesTrak catalogue. Find the International Space Station. Rust and WebGPU. |
+| [AstrOS](https://tenzanlogic.com/astros/?lang=en) | Shows satellites and space debris on their orbits in your browser, calculated from the CelesTrak catalogue. Find the International Space Station. Rust and WebGPU. |
 | [llm.wasm](https://netbr3ak.github.io/llm.wasm/) | Chat with Qwen3.5-2B in a browser tab. The first chat downloads a 1.21 GB model. [Source code](https://github.com/NetBr3ak/llm.wasm) |
 | [Voxmill](https://tenzanlogic.com/en/voxmill/) | A cloud service that turns a meeting recording into a transcript with speaker labels. In development, not available yet. |
 | [hdfour](https://github.com/NetBr3ak/hdfour) | Reads HDF4 and HDF-EOS2 files, used for some NASA satellite data, without the HDF4 C library. Rust, with Python and WebAssembly bindings. Work in progress. |
